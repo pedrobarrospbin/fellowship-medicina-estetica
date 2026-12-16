@@ -12,4 +12,4 @@ A página inteira está em um único arquivo, `index.html`, com as fotos embutid
 
 ## Pré-inscrição
 
-O formulário não guarda dados. Ao enviar, ele abre o WhatsApp com as respostas já escritas para o número da clínica. Para trocar o número, procure por `556298520095` no `index.html` e substitua em todas as ocorrências.
+O formulário não guarda dados. Ao enviar, ele abre o WhatsApp com as respostas já escritas para o número da clínica. Para trocar o número, procure por `5562998520095` no `index.html` e substitua em todas as ocorrências.
