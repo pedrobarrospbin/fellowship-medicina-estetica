@@ -1,1 +1,15 @@
-# fellowship-medicina-estetica
+# Fellowship em Medicina Estética
+
+Landing page do Fellowship em Medicina Estética com a Dra. Nathalia de Pina, no Spa Relancer (Goiânia/GO).
+
+A página inteira está em um único arquivo, `index.html`, com as fotos embutidas. Não precisa de build nem de dependências.
+
+## Publicar com GitHub Pages
+
+1. Em **Settings → Pages**, em **Build and deployment**, escolha **Deploy from a branch**.
+2. Selecione a branch `main` e a pasta `/ (root)` e clique em **Save**.
+3. Em 1 a 2 minutos a página fica disponível em `https://pedrobarrospbin.github.io/fellowship-medicina-estetica/`.
+
+## Pré-inscrição
+
+O formulário não guarda dados. Ao enviar, ele abre o WhatsApp com as respostas já escritas para o número da clínica. Para trocar o número, procure por `556298520095` no `index.html` e substitua em todas as ocorrências.
