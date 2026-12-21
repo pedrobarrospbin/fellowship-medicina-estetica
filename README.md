@@ -8,7 +8,7 @@ A página inteira está em um único arquivo, `index.html`, com as fotos embutid
 
 1. Em **Settings → Pages**, em **Build and deployment**, escolha **Deploy from a branch**.
 2. Selecione a branch `main` e a pasta `/ (root)` e clique em **Save**.
-3. Em 1 a 2 minutos a página fica disponível em `https://pedrobarrospbin.github.io/fellowship-medicina-estetica/`.
+3. A página fica disponível em https://fellowship.relancercursos.com.br (domínio guardado no arquivo `CNAME`; DNS no Registro.br: `CNAME` com nome `fellowship` apontando para `pedrobarrospbin.github.io`).
 
 ## Pré-inscrição
 
